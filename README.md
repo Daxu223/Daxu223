@@ -19,4 +19,3 @@ I have a deep passion for full-stack development, systems architecture, and comp
 
 ### 📫 Connect with me
 *   **LinkedIn:** [samu-kollin](https://linkedin.com/in/samu-kollin-66ba8b2aa)
-*   **Writings:** [Medium (@daxu223)](https://medium.com/@daxu223)
